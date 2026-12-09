@@ -1,0 +1,161 @@
+prompt,temperature,calisma,baslik,beklenen,tahmin,ham_cevap
+p1_kisa,0,1,Teknoloji şirketinin hisseleri çip krizi nedeniyle sert düştü,ekonomi,teknoloji,teknoloji
+p1_kisa,0,1,Yapay zeka destekli cihaz kanseri erken evrede tespit ediyor,saglik,teknoloji,teknoloji
+p1_kisa,0,1,Olimpiyat şampiyonunun hayatını anlatan belgesel vizyona girdi,kultur,kultur,kultur
+p1_kisa,0,1,Yeni mobil işletim sistemi güncellemesi pil ömrünü uzattı,teknoloji,teknoloji,teknoloji
+p1_kisa,0,1,Milli takım kamp çalışmalarına yoğun sis nedeniyle ara verdi,spor,spor,spor
+p1_kisa,0,1,Enflasyon beklentileri sonrası altın fiyatları rekor kırdı,ekonomi,ekonomi,ekonomi
+p1_kisa,0,1,Kış aylarında D vitamini eksikliği artıyor,saglik,saglik,saglik
+p1_kisa,0,1,Sanat galerisinde açılan sergi ilk haftada 50 bin ziyaretçi çekti,kultur,kultur,kultur
+p1_kisa,0,1,Oyun konsolu üreticisi yeni nesil cihazını tanıttı,teknoloji,teknoloji,teknoloji
+p1_kisa,0,1,Türkiye Kupası finalinde seyirci rekoru kırıldı,spor,spor,spor
+p1_kisa,0,2,Teknoloji şirketinin hisseleri çip krizi nedeniyle sert düştü,ekonomi,teknoloji,teknoloji
+p1_kisa,0,2,Yapay zeka destekli cihaz kanseri erken evrede tespit ediyor,saglik,teknoloji,teknoloji
+p1_kisa,0,2,Olimpiyat şampiyonunun hayatını anlatan belgesel vizyona girdi,kultur,kultur,kultur
+p1_kisa,0,2,Yeni mobil işletim sistemi güncellemesi pil ömrünü uzattı,teknoloji,teknoloji,teknoloji
+p1_kisa,0,2,Milli takım kamp çalışmalarına yoğun sis nedeniyle ara verdi,spor,spor,spor
+p1_kisa,0,2,Enflasyon beklentileri sonrası altın fiyatları rekor kırdı,ekonomi,ekonomi,ekonomi
+p1_kisa,0,2,Kış aylarında D vitamini eksikliği artıyor,saglik,saglik,saglik
+p1_kisa,0,2,Sanat galerisinde açılan sergi ilk haftada 50 bin ziyaretçi çekti,kultur,kultur,kultur
+p1_kisa,0,2,Oyun konsolu üreticisi yeni nesil cihazını tanıttı,teknoloji,teknoloji,teknoloji
+p1_kisa,0,2,Türkiye Kupası finalinde seyirci rekoru kırıldı,spor,spor,spor
+p2_ayrintili,0,1,Teknoloji şirketinin hisseleri çip krizi nedeniyle sert düştü,ekonomi,teknoloji,teknoloji
+p2_ayrintili,0,1,Yapay zeka destekli cihaz kanseri erken evrede tespit ediyor,saglik,saglik,saglik
+p2_ayrintili,0,1,Olimpiyat şampiyonunun hayatını anlatan belgesel vizyona girdi,kultur,kultur,kultur
+p2_ayrintili,0,1,Yeni mobil işletim sistemi güncellemesi pil ömrünü uzattı,teknoloji,teknoloji,teknoloji
+p2_ayrintili,0,1,Milli takım kamp çalışmalarına yoğun sis nedeniyle ara verdi,spor,spor,spor
+p2_ayrintili,0,1,Enflasyon beklentileri sonrası altın fiyatları rekor kırdı,ekonomi,ekonomi,ekonomi
+p2_ayrintili,0,1,Kış aylarında D vitamini eksikliği artıyor,saglik,saglik,saglik
+p2_ayrintili,0,1,Sanat galerisinde açılan sergi ilk haftada 50 bin ziyaretçi çekti,kultur,kultur,kultur
+p2_ayrintili,0,1,Oyun konsolu üreticisi yeni nesil cihazını tanıttı,teknoloji,teknoloji,teknoloji
+p2_ayrintili,0,1,Türkiye Kupası finalinde seyirci rekoru kırıldı,spor,spor,spor
+p2_ayrintili,0,2,Teknoloji şirketinin hisseleri çip krizi nedeniyle sert düştü,ekonomi,teknoloji,teknoloji
+p2_ayrintili,0,2,Yapay zeka destekli cihaz kanseri erken evrede tespit ediyor,saglik,saglik,saglik
+p2_ayrintili,0,2,Olimpiyat şampiyonunun hayatını anlatan belgesel vizyona girdi,kultur,kultur,kultur
+p2_ayrintili,0,2,Yeni mobil işletim sistemi güncellemesi pil ömrünü uzattı,teknoloji,teknoloji,teknoloji
+p2_ayrintili,0,2,Milli takım kamp çalışmalarına yoğun sis nedeniyle ara verdi,spor,spor,spor
+p2_ayrintili,0,2,Enflasyon beklentileri sonrası altın fiyatları rekor kırdı,ekonomi,ekonomi,ekonomi
+p2_ayrintili,0,2,Kış aylarında D vitamini eksikliği artıyor,saglik,saglik,saglik
+p2_ayrintili,0,2,Sanat galerisinde açılan sergi ilk haftada 50 bin ziyaretçi çekti,kultur,kultur,kultur
+p2_ayrintili,0,2,Oyun konsolu üreticisi yeni nesil cihazını tanıttı,teknoloji,teknoloji,teknoloji
+p2_ayrintili,0,2,Türkiye Kupası finalinde seyirci rekoru kırıldı,spor,spor,spor
+p3_fewshot,0,1,Teknoloji şirketinin hisseleri çip krizi nedeniyle sert düştü,ekonomi,ekonomi,ekonomi
+p3_fewshot,0,1,Yapay zeka destekli cihaz kanseri erken evrede tespit ediyor,saglik,saglik,saglik
+p3_fewshot,0,1,Olimpiyat şampiyonunun hayatını anlatan belgesel vizyona girdi,kultur,kultur,kultur
+p3_fewshot,0,1,Yeni mobil işletim sistemi güncellemesi pil ömrünü uzattı,teknoloji,teknoloji,teknoloji
+p3_fewshot,0,1,Milli takım kamp çalışmalarına yoğun sis nedeniyle ara verdi,spor,spor,spor
+p3_fewshot,0,1,Enflasyon beklentileri sonrası altın fiyatları rekor kırdı,ekonomi,ekonomi,ekonomi
+p3_fewshot,0,1,Kış aylarında D vitamini eksikliği artıyor,saglik,saglik,saglik
+p3_fewshot,0,1,Sanat galerisinde açılan sergi ilk haftada 50 bin ziyaretçi çekti,kultur,kultur,kultur
+p3_fewshot,0,1,Oyun konsolu üreticisi yeni nesil cihazını tanıttı,teknoloji,teknoloji,teknoloji
+p3_fewshot,0,1,Türkiye Kupası finalinde seyirci rekoru kırıldı,spor,spor,spor
+p3_fewshot,0,2,Teknoloji şirketinin hisseleri çip krizi nedeniyle sert düştü,ekonomi,ekonomi,ekonomi
+p3_fewshot,0,2,Yapay zeka destekli cihaz kanseri erken evrede tespit ediyor,saglik,saglik,saglik
+p3_fewshot,0,2,Olimpiyat şampiyonunun hayatını anlatan belgesel vizyona girdi,kultur,kultur,kultur
+p3_fewshot,0,2,Yeni mobil işletim sistemi güncellemesi pil ömrünü uzattı,teknoloji,teknoloji,teknoloji
+p3_fewshot,0,2,Milli takım kamp çalışmalarına yoğun sis nedeniyle ara verdi,spor,spor,spor
+p3_fewshot,0,2,Enflasyon beklentileri sonrası altın fiyatları rekor kırdı,ekonomi,ekonomi,ekonomi
+p3_fewshot,0,2,Kış aylarında D vitamini eksikliği artıyor,saglik,saglik,saglik
+p3_fewshot,0,2,Sanat galerisinde açılan sergi ilk haftada 50 bin ziyaretçi çekti,kultur,kultur,kultur
+p3_fewshot,0,2,Oyun konsolu üreticisi yeni nesil cihazını tanıttı,teknoloji,teknoloji,teknoloji
+p3_fewshot,0,2,Türkiye Kupası finalinde seyirci rekoru kırıldı,spor,spor,spor
+p4_format,0,1,Teknoloji şirketinin hisseleri çip krizi nedeniyle sert düştü,ekonomi,ekonomi,ekonomi
+p4_format,0,1,Yapay zeka destekli cihaz kanseri erken evrede tespit ediyor,saglik,teknoloji,teknoloji
+p4_format,0,1,Olimpiyat şampiyonunun hayatını anlatan belgesel vizyona girdi,kultur,kultur,kultur
+p4_format,0,1,Yeni mobil işletim sistemi güncellemesi pil ömrünü uzattı,teknoloji,teknoloji,teknoloji
+p4_format,0,1,Milli takım kamp çalışmalarına yoğun sis nedeniyle ara verdi,spor,spor,spor
+p4_format,0,1,Enflasyon beklentileri sonrası altın fiyatları rekor kırdı,ekonomi,ekonomi,ekonomi
+p4_format,0,1,Kış aylarında D vitamini eksikliği artıyor,saglik,saglik,saglik
+p4_format,0,1,Sanat galerisinde açılan sergi ilk haftada 50 bin ziyaretçi çekti,kultur,kultur,kultur
+p4_format,0,1,Oyun konsolu üreticisi yeni nesil cihazını tanıttı,teknoloji,teknoloji,teknoloji
+p4_format,0,1,Türkiye Kupası finalinde seyirci rekoru kırıldı,spor,spor,spor
+p4_format,0,2,Teknoloji şirketinin hisseleri çip krizi nedeniyle sert düştü,ekonomi,ekonomi,ekonomi
+p4_format,0,2,Yapay zeka destekli cihaz kanseri erken evrede tespit ediyor,saglik,teknoloji,teknoloji
+p4_format,0,2,Olimpiyat şampiyonunun hayatını anlatan belgesel vizyona girdi,kultur,kultur,kultur
+p4_format,0,2,Yeni mobil işletim sistemi güncellemesi pil ömrünü uzattı,teknoloji,teknoloji,teknoloji
+p4_format,0,2,Milli takım kamp çalışmalarına yoğun sis nedeniyle ara verdi,spor,spor,spor
+p4_format,0,2,Enflasyon beklentileri sonrası altın fiyatları rekor kırdı,ekonomi,ekonomi,ekonomi
+p4_format,0,2,Kış aylarında D vitamini eksikliği artıyor,saglik,saglik,saglik
+p4_format,0,2,Sanat galerisinde açılan sergi ilk haftada 50 bin ziyaretçi çekti,kultur,kultur,kultur
+p4_format,0,2,Oyun konsolu üreticisi yeni nesil cihazını tanıttı,teknoloji,teknoloji,teknoloji
+p4_format,0,2,Türkiye Kupası finalinde seyirci rekoru kırıldı,spor,spor,spor
+p1_kisa,1,1,Teknoloji şirketinin hisseleri çip krizi nedeniyle sert düştü,ekonomi,ekonomi,ekonomi
+p1_kisa,1,1,Yapay zeka destekli cihaz kanseri erken evrede tespit ediyor,saglik,saglik,saglik
+p1_kisa,1,1,Olimpiyat şampiyonunun hayatını anlatan belgesel vizyona girdi,kultur,spor,spor
+p1_kisa,1,1,Yeni mobil işletim sistemi güncellemesi pil ömrünü uzattı,teknoloji,teknoloji,teknoloji
+p1_kisa,1,1,Milli takım kamp çalışmalarına yoğun sis nedeniyle ara verdi,spor,spor,spor
+p1_kisa,1,1,Enflasyon beklentileri sonrası altın fiyatları rekor kırdı,ekonomi,ekonomi,ekonomi
+p1_kisa,1,1,Kış aylarında D vitamini eksikliği artıyor,saglik,saglik,saglik
+p1_kisa,1,1,Sanat galerisinde açılan sergi ilk haftada 50 bin ziyaretçi çekti,kultur,kultur,kultur
+p1_kisa,1,1,Oyun konsolu üreticisi yeni nesil cihazını tanıttı,teknoloji,teknoloji,teknoloji
+p1_kisa,1,1,Türkiye Kupası finalinde seyirci rekoru kırıldı,spor,spor,spor
+p1_kisa,1,2,Teknoloji şirketinin hisseleri çip krizi nedeniyle sert düştü,ekonomi,teknoloji,teknoloji
+p1_kisa,1,2,Yapay zeka destekli cihaz kanseri erken evrede tespit ediyor,saglik,saglik,saglik
+p1_kisa,1,2,Olimpiyat şampiyonunun hayatını anlatan belgesel vizyona girdi,kultur,spor,spor
+p1_kisa,1,2,Yeni mobil işletim sistemi güncellemesi pil ömrünü uzattı,teknoloji,teknoloji,teknoloji
+p1_kisa,1,2,Milli takım kamp çalışmalarına yoğun sis nedeniyle ara verdi,spor,spor,spor
+p1_kisa,1,2,Enflasyon beklentileri sonrası altın fiyatları rekor kırdı,ekonomi,ekonomi,ekonomi
+p1_kisa,1,2,Kış aylarında D vitamini eksikliği artıyor,saglik,saglik,saglik
+p1_kisa,1,2,Sanat galerisinde açılan sergi ilk haftada 50 bin ziyaretçi çekti,kultur,kultur,kultur
+p1_kisa,1,2,Oyun konsolu üreticisi yeni nesil cihazını tanıttı,teknoloji,teknoloji,teknoloji
+p1_kisa,1,2,Türkiye Kupası finalinde seyirci rekoru kırıldı,spor,spor,spor
+p2_ayrintili,1,1,Teknoloji şirketinin hisseleri çip krizi nedeniyle sert düştü,ekonomi,ekonomi,ekonomi
+p2_ayrintili,1,1,Yapay zeka destekli cihaz kanseri erken evrede tespit ediyor,saglik,teknoloji,teknoloji
+p2_ayrintili,1,1,Olimpiyat şampiyonunun hayatını anlatan belgesel vizyona girdi,kultur,kultur,kultur
+p2_ayrintili,1,1,Yeni mobil işletim sistemi güncellemesi pil ömrünü uzattı,teknoloji,teknoloji,teknoloji
+p2_ayrintili,1,1,Milli takım kamp çalışmalarına yoğun sis nedeniyle ara verdi,spor,spor,spor
+p2_ayrintili,1,1,Enflasyon beklentileri sonrası altın fiyatları rekor kırdı,ekonomi,ekonomi,ekonomi
+p2_ayrintili,1,1,Kış aylarında D vitamini eksikliği artıyor,saglik,saglik,saglik
+p2_ayrintili,1,1,Sanat galerisinde açılan sergi ilk haftada 50 bin ziyaretçi çekti,kultur,kultur,kultur
+p2_ayrintili,1,1,Oyun konsolu üreticisi yeni nesil cihazını tanıttı,teknoloji,teknoloji,teknoloji
+p2_ayrintili,1,1,Türkiye Kupası finalinde seyirci rekoru kırıldı,spor,spor,spor
+p2_ayrintili,1,2,Teknoloji şirketinin hisseleri çip krizi nedeniyle sert düştü,ekonomi,ekonomi,ekonomi
+p2_ayrintili,1,2,Yapay zeka destekli cihaz kanseri erken evrede tespit ediyor,saglik,teknoloji,teknoloji
+p2_ayrintili,1,2,Olimpiyat şampiyonunun hayatını anlatan belgesel vizyona girdi,kultur,kultur,kultur
+p2_ayrintili,1,2,Yeni mobil işletim sistemi güncellemesi pil ömrünü uzattı,teknoloji,teknoloji,teknoloji
+p2_ayrintili,1,2,Milli takım kamp çalışmalarına yoğun sis nedeniyle ara verdi,spor,spor,spor
+p2_ayrintili,1,2,Enflasyon beklentileri sonrası altın fiyatları rekor kırdı,ekonomi,ekonomi,ekonomi
+p2_ayrintili,1,2,Kış aylarında D vitamini eksikliği artıyor,saglik,saglik,saglik
+p2_ayrintili,1,2,Sanat galerisinde açılan sergi ilk haftada 50 bin ziyaretçi çekti,kultur,kultur,kultur
+p2_ayrintili,1,2,Oyun konsolu üreticisi yeni nesil cihazını tanıttı,teknoloji,teknoloji,teknoloji
+p2_ayrintili,1,2,Türkiye Kupası finalinde seyirci rekoru kırıldı,spor,spor,spor
+p3_fewshot,1,1,Teknoloji şirketinin hisseleri çip krizi nedeniyle sert düştü,ekonomi,ekonomi,ekonomi
+p3_fewshot,1,1,Yapay zeka destekli cihaz kanseri erken evrede tespit ediyor,saglik,saglik,saglik
+p3_fewshot,1,1,Olimpiyat şampiyonunun hayatını anlatan belgesel vizyona girdi,kultur,kultur,kultur
+p3_fewshot,1,1,Yeni mobil işletim sistemi güncellemesi pil ömrünü uzattı,teknoloji,teknoloji,teknoloji
+p3_fewshot,1,1,Milli takım kamp çalışmalarına yoğun sis nedeniyle ara verdi,spor,spor,spor
+p3_fewshot,1,1,Enflasyon beklentileri sonrası altın fiyatları rekor kırdı,ekonomi,ekonomi,ekonomi
+p3_fewshot,1,1,Kış aylarında D vitamini eksikliği artıyor,saglik,saglik,saglik
+p3_fewshot,1,1,Sanat galerisinde açılan sergi ilk haftada 50 bin ziyaretçi çekti,kultur,kultur,kultur
+p3_fewshot,1,1,Oyun konsolu üreticisi yeni nesil cihazını tanıttı,teknoloji,teknoloji,teknoloji
+p3_fewshot,1,1,Türkiye Kupası finalinde seyirci rekoru kırıldı,spor,spor,spor
+p3_fewshot,1,2,Teknoloji şirketinin hisseleri çip krizi nedeniyle sert düştü,ekonomi,ekonomi,ekonomi
+p3_fewshot,1,2,Yapay zeka destekli cihaz kanseri erken evrede tespit ediyor,saglik,saglik,saglik
+p3_fewshot,1,2,Olimpiyat şampiyonunun hayatını anlatan belgesel vizyona girdi,kultur,kultur,kultur
+p3_fewshot,1,2,Yeni mobil işletim sistemi güncellemesi pil ömrünü uzattı,teknoloji,teknoloji,teknoloji
+p3_fewshot,1,2,Milli takım kamp çalışmalarına yoğun sis nedeniyle ara verdi,spor,spor,spor
+p3_fewshot,1,2,Enflasyon beklentileri sonrası altın fiyatları rekor kırdı,ekonomi,ekonomi,ekonomi
+p3_fewshot,1,2,Kış aylarında D vitamini eksikliği artıyor,saglik,saglik,saglik
+p3_fewshot,1,2,Sanat galerisinde açılan sergi ilk haftada 50 bin ziyaretçi çekti,kultur,kultur,kultur
+p3_fewshot,1,2,Oyun konsolu üreticisi yeni nesil cihazını tanıttı,teknoloji,teknoloji,teknoloji
+p3_fewshot,1,2,Türkiye Kupası finalinde seyirci rekoru kırıldı,spor,spor,spor
+p4_format,1,1,Teknoloji şirketinin hisseleri çip krizi nedeniyle sert düştü,ekonomi,teknoloji,teknoloji
+p4_format,1,1,Yapay zeka destekli cihaz kanseri erken evrede tespit ediyor,saglik,teknoloji,teknoloji
+p4_format,1,1,Olimpiyat şampiyonunun hayatını anlatan belgesel vizyona girdi,kultur,kultur,kultur
+p4_format,1,1,Yeni mobil işletim sistemi güncellemesi pil ömrünü uzattı,teknoloji,teknoloji,teknoloji
+p4_format,1,1,Milli takım kamp çalışmalarına yoğun sis nedeniyle ara verdi,spor,spor,spor
+p4_format,1,1,Enflasyon beklentileri sonrası altın fiyatları rekor kırdı,ekonomi,ekonomi,ekonomi
+p4_format,1,1,Kış aylarında D vitamini eksikliği artıyor,saglik,saglik,saglik
+p4_format,1,1,Sanat galerisinde açılan sergi ilk haftada 50 bin ziyaretçi çekti,kultur,kultur,kultur
+p4_format,1,1,Oyun konsolu üreticisi yeni nesil cihazını tanıttı,teknoloji,teknoloji,teknoloji
+p4_format,1,1,Türkiye Kupası finalinde seyirci rekoru kırıldı,spor,spor,spor
+p4_format,1,2,Teknoloji şirketinin hisseleri çip krizi nedeniyle sert düştü,ekonomi,teknoloji,teknoloji
+p4_format,1,2,Yapay zeka destekli cihaz kanseri erken evrede tespit ediyor,saglik,saglik,saglik
+p4_format,1,2,Olimpiyat şampiyonunun hayatını anlatan belgesel vizyona girdi,kultur,kultur,kultur
+p4_format,1,2,Yeni mobil işletim sistemi güncellemesi pil ömrünü uzattı,teknoloji,teknoloji,teknoloji
+p4_format,1,2,Milli takım kamp çalışmalarına yoğun sis nedeniyle ara verdi,spor,spor,spor
+p4_format,1,2,Enflasyon beklentileri sonrası altın fiyatları rekor kırdı,ekonomi,ekonomi,ekonomi
+p4_format,1,2,Kış aylarında D vitamini eksikliği artıyor,saglik,saglik,saglik
+p4_format,1,2,Sanat galerisinde açılan sergi ilk haftada 50 bin ziyaretçi çekti,kultur,kultur,kultur
+p4_format,1,2,Oyun konsolu üreticisi yeni nesil cihazını tanıttı,teknoloji,teknoloji,teknoloji
+p4_format,1,2,Türkiye Kupası finalinde seyirci rekoru kırıldı,spor,spor,spor

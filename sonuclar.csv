@@ -1,0 +1,17 @@
+model,prompt,temperature,calisma,dogru,bicim_uyumu,toplam
+openai/gpt-oss-20b,p1_kisa,0,1,8,10,10
+openai/gpt-oss-20b,p1_kisa,0,2,8,10,10
+openai/gpt-oss-20b,p2_ayrintili,0,1,9,10,10
+openai/gpt-oss-20b,p2_ayrintili,0,2,9,10,10
+openai/gpt-oss-20b,p3_fewshot,0,1,10,10,10
+openai/gpt-oss-20b,p3_fewshot,0,2,10,10,10
+openai/gpt-oss-20b,p4_format,0,1,9,10,10
+openai/gpt-oss-20b,p4_format,0,2,9,10,10
+openai/gpt-oss-20b,p1_kisa,1,1,9,10,10
+openai/gpt-oss-20b,p1_kisa,1,2,8,10,10
+openai/gpt-oss-20b,p2_ayrintili,1,1,9,10,10
+openai/gpt-oss-20b,p2_ayrintili,1,2,9,10,10
+openai/gpt-oss-20b,p3_fewshot,1,1,10,10,10
+openai/gpt-oss-20b,p3_fewshot,1,2,10,10,10
+openai/gpt-oss-20b,p4_format,1,1,8,10,10
+openai/gpt-oss-20b,p4_format,1,2,9,10,10
