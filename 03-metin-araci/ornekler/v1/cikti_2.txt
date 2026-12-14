@@ -1,0 +1,7 @@
+Hash tablosu, anahtar‑değer çiftlerini saklayan ve ortalama O(1) sürede arama, ekleme, silme sağlayan bir veri yapısıdır.
+
+- Anahtar, bir hash fonksiyonu ile tam sayıya çevrilir; bu sayı tablo boyutuna göre mod alınarak dizi indisi bulunur.  
+- Çakışma (collision) oluştuğunda iki temel çözüm yolu vardır: zincirleme (her indis bir bağlı liste tutar) ve açık adresleme (doğrusal yoklama veya ikinci dereceden yoklama kullanılır).  
+- Doluluk oranı (load factor) = eleman sayısı / tablo boyutu; oran 0,75 eşiğini geçtiğinde tablo iki katına büyütülür ve tüm elemanlar yeniden hash'lenir (rehashing).  
+- İyi bir hash fonksiyonu anahtarları tabloya düzgün dağıtmalı ve aynı anahtar için her zaman aynı sonucu üretmelidir.  
+- En kötü durumda, tüm anahtarlar aynı indise düşerse işlemler O(n) süreye çıkar.

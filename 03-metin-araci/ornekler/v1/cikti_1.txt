@@ -1,0 +1,9 @@
+Süreç yönetimi, bir programın çalıştırılması sırasında geçirdiği durumlar, zamanlayıcı algoritmaları ve bağlam değiştirme maliyetini inceler.  
+
+- Süreç, belleğe yüklenmiş, CPU zamanı alan aktif varlık; adres alanı, program sayacı, yazmaçları ve yığını (stack) içerir.  
+- Yaşam döngüsü beş durumdan oluşur: yeni (new), hazır (ready), çalışıyor (running), bekliyor (waiting) ve sonlandı (terminated).  
+- Hazır durumundaki süreç, CPU'nun kendisine atanmasını bekler; G/Ç başlatan süreç bekleme durumuna geçer ve işlem bitince tekrar hazır kuyruğa döner.  
+- CPU zamanlayıcısı (scheduler), hazır kuyruğundaki süreçlerden hangisinin çalışacağını seçer; temel algoritmalar: FCFS, SJF, öncelik tabanlı zamanlama ve Round Robin.  
+- Round Robin’da her sürece sabit bir zaman dilimi (time quantum) verilir; zaman dilimi dolunca süreç kuyruğun sonuna eklenir.  
+- Zaman dilimi çok küçükse bağlam değiştirme (context switch) maliyeti artar, çok büyükse algoritma FCFS’e benzer bir davranış sergiler.  
+- Bağlam değiştirme, CPU’nun bir süreçten diğerine geçerken eski sürecin durumunu PCB’ye (Process Control Block) kaydetmesi ve yenisinin durumunu yüklemesidir; bu sürede yararlı iş yapılmaz, saf ek yüktür.

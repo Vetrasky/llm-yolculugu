@@ -1,0 +1,9 @@
+Ana fikir: Bellek yönetimi, RAM’i süreçler arasında koruyarak, paylaşarak ve verimli kullanarak çeşitli teknikler (bitişik ayırma, sayfalama, bölütleme, sanal bellek, çok seviyeli sayfalama, sayfa değiştirme algoritmaları) ve copy‑on‑write yöntemiyle düzenler.
+
+- Mantıksal adresler CPU üretir, MMU fiziksel adrese çevirir; basit yöntemde taban yazmacası eklenir, sınır yazmacası bölge dışına çıkmayı engeller.  
+- Bitişik bellek ayırmada first fit, best fit, worst fit stratejileri boşluk seçer; süreç çıkınca dış parçalanma oluşur, bellek sıkıştırma giderir fakat maliyetlidir.  
+- Sayfalama mantıksal sayfaları aynı boyutta çerçevelere yerleştirir; sayfa tablosu sayfa‑numarasını çerçeveye eşler, TLB çevirileri hızlandırır, TLB’de hit varsa hızlı, miss olduğunda ek çeviri gerekir.  
+- Bölütleme kod, veri, yığın gibi değişken boyutlu bölütlere ayırır; mantıksal adres bölüt numarası ve ofsetten oluşur, bölüt tablosu taban ve sınır tutar, dış parçalanma tekrar ortaya çıkar.  
+- Sanal bellek demand paging ile çalışır; sayfa hatası oluşunca OS diskteki sayfayı boş çerçeveye yükler, sayfa tablosunu günceller, sayfa hatası yavaş olduğundan oranı düşük tutulmalıdır.  
+- Sayfa değiştirme algoritmaları FIFO, Belady anomalisi, optimal ve LRU’yu içerir; çerçeve yetersizse sürekli hatalar thrashing’e yol açar, çalışma kümesi (working set) ile önlenir.  
+- Çok seviyeli sayfalama büyük adres uzaylarında tablo boyutunu azaltır; ters sayfa tablosu her çerçeveye tek giriş verir, arama yavaş olduğundan hash tablosu ile birlikte kullanılır; copy‑on‑write fork sonrası sayfaları okunabilir paylaşır, yazma isteğinde kopya oluşturur, bellek ve zaman tasarrufu sağlar, exec çağrısında büyük kazanç verir.

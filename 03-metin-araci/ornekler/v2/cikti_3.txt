@@ -1,0 +1,7 @@
+Ana fikir: Aşırı öğrenme modeli eğitim verisine çok iyi uyararak yeni veride başarısız olmasına yol açar ve bunun önlenmesi için veri artırma, model basitleştirme, erken durdurma ve düzenlileştirme gibi yöntemler kullanılır.
+
+- Aşırı öğrenme, eğitim hatasının çok düşük, doğrulama hatasının yüksek olmasıyla görülür; yetersiz öğrenme (underfitting) ise her iki hatada da kötü sonuç verir.  
+- Aşırı öğrenmeyi azaltma yolları: daha fazla eğitim verisi toplamak, modeli basitleştirmek, erken durdurma (early stopping) uygulamak, düzenlileştirme (regularization) kullanmak.  
+- L1 düzenlileştirme, kayıp fonksiyonuna ağırlıkların mutlak değerleri toplamını ekler ve bazı ağırlıkları sıfıra iterek özellik seçimi yapar; L2 düzenlileştirme ise ağırlıkların kareleri toplamını ekler ve ağırlıkları küçük tutar.  
+- Dropout, sinir ağlarında eğitim sırasında nöronların belirli bir olasılıkla rastgele devre dışı bırakılmasıdır.  
+- Veri seti eğitim, doğrulama ve test olarak ayrılır; hiperparametreler doğrulama kümesiyle seçilir, test kümesi ise sadece modelin genel başarısını ölçmek için bir kez kullanılır.

@@ -1,0 +1,9 @@
+Ana fikir: Fiyat değişimlerinin arz, talep ve piyasa dengesine etkisi ile talebin fiyat esnekliği kavramı mikroekonominin temel ilişkilerini açıklar.
+
+- Talep kanunu: diğer koşullar sabitken fiyat artınca talep edilen miktar azalır.  
+- Arz kanunu: fiyat artınca arz edilen miktar artar.  
+- Piyasa dengesi, arz ve talep eğrilerinin kesiştiği noktada oluşur; bu noktadaki fiyata denge fiyatı, miktara denge miktarı denir.  
+- Fiyat denge fiyatının üzerindeyse arz fazlası oluşur ve satıcılar fiyatı düşürmek zorunda kalır; altında ise talep fazlası (kıtlık) oluşur ve fiyat yükselir.  
+- Talep eğrisi gelir artışı gibi bir faktörle kayarsa, denge fiyatı ve miktarı birlikte yükselir.  
+- Talebin fiyat esnekliği, fiyattaki %1'lik değişmeye karşı talep edilen miktarın yüzde kaç değiştiğini ölçer; mutlak değeri 1'den büyükse talep esnek, 1'den küçükse esnek değildir.  
+- İkame malı çok olan ürünlerin talebi daha esnek olur; ekmek ve ilaç gibi zorunlu mallarda talep esnek değildir.

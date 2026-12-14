@@ -23,3 +23,13 @@ python calistir.py
 
 ## Dosyalar
 `veri.csv` (elle hazırlanan doğru cevaplar), `calistir.py`, `sonuclar.csv`, `ham_cevaplar.csv`, `bulgular.md`
+
+## Prompt Günlüğü (ölçülen sonuçlar, model: openai/gpt-oss-20b)
+| Prompt | Değişiklik | T=0 (#1, #2) | T=1 (#1, #2) |
+|---|---|---|---|
+| p1_kisa | başlangıç | 8, 8 | 9, 8 |
+| p2_ayrintili | +kategori tanımları | 9, 9 | 9, 9 |
+| p3_fewshot | +5 örnek | 10, 10 | 10, 10 |
+| p4_format | +yalnızca kategori adı kuralı | 9, 9 | 8, 9 |
+
+Sonuç: en iyi ve en kararlı prompt p3_fewshot. Ayrıntılı yorum `bulgular.md` dosyasında.

@@ -1,0 +1,7 @@
+Biyoloji - Hücresel Solunum
+
+Hücresel solunum, besinlerdeki glikozun parçalanarak hücrenin enerji birimi olan ATP'nin üretildiği süreçtir. Oksijenli solunumun genel denklemi şöyledir: glikoz + oksijen -> karbondioksit + su + enerji. Üç ana aşamadan oluşur: glikoliz, Krebs döngüsü ve oksidatif fosforilasyon (elektron taşıma zinciri).
+
+Glikoliz sitoplazmada gerçekleşir ve oksijen gerektirmez. Bir glikoz molekülü iki pirüvata parçalanır; net 2 ATP ve 2 NADH kazanılır. Pirüvat mitokondriye girer, asetil-KoA'ya dönüşür ve mitokondri matriksinde Krebs döngüsüne katılır. Bu döngüde CO2 açığa çıkar, NADH ve FADH2 üretilir. Elektron taşıma zinciri mitokondrinin iç zarında bulunur; NADH ve FADH2 elektronlarını burada bırakır, son elektron alıcısı oksijendir ve oksijen suya indirgenir. Bu aşamada ATP sentaz enzimi ile yaklaşık 26-28 ATP üretilir.
+
+Oksijen yoksa pirüvat fermantasyona uğrar. Hayvan hücrelerinde laktik asit fermantasyonu, mayada alkol fermantasyonu görülür. Fermantasyonda yalnızca glikolizdeki 2 ATP kazanılır, bu yüzden verimi oksijenli solunumdan çok düşüktür.

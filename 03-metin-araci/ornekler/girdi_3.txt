@@ -1,0 +1,7 @@
+Makine Öğrenmesi - Aşırı Öğrenme ve Düzenlileştirme
+
+Aşırı öğrenme (overfitting), modelin eğitim verisini ezberleyip yeni veride kötü performans göstermesidir. Belirtisi, eğitim hatasının çok düşük, doğrulama (validation) hatasının ise yüksek olmasıdır. Tersi olan yetersiz öğrenmede (underfitting) model hem eğitim hem doğrulama verisinde kötü sonuç verir; çünkü veriyi öğrenebilecek kapasiteye sahip değildir.
+
+Aşırı öğrenmeyi azaltmanın başlıca yolları şunlardır: daha fazla eğitim verisi toplamak, modeli basitleştirmek, erken durdurma (early stopping) uygulamak ve düzenlileştirme (regularization) kullanmak. L1 düzenlileştirme kayıp fonksiyonuna ağırlıkların mutlak değerleri toplamını ekler ve bazı ağırlıkları tam sıfıra iterek özellik seçimi yapar. L2 düzenlileştirme ise ağırlıkların kareleri toplamını ekler ve ağırlıkları küçük tutar. Sinir ağlarında dropout, eğitim sırasında nöronların belirli bir olasılıkla rastgele devre dışı bırakılmasıdır.
+
+Veri; eğitim, doğrulama ve test olarak ayrılır. Hiperparametreler doğrulama kümesiyle seçilir; test kümesi yalnızca en sonda, modelin genel başarısını ölçmek için bir kez kullanılır.

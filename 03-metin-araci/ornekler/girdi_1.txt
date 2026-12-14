@@ -1,0 +1,9 @@
+İşletim Sistemleri - Süreç Yönetimi
+
+Süreç (process), çalışmakta olan bir programdır. Program diskte duran pasif bir dosyadır; süreç ise belleğe yüklenmiş, CPU zamanı alan aktif varlıktır. Her sürecin kendi adres alanı, program sayacı (program counter), yazmaçları ve yığını (stack) vardır.
+
+Bir süreç yaşam döngüsünde beş durumdan geçer: yeni (new), hazır (ready), çalışıyor (running), bekliyor (waiting) ve sonlandı (terminated). Hazır durumundaki süreç CPU'nun kendisine atanmasını bekler. Çalışan süreç bir G/Ç işlemi başlatırsa bekleme durumuna geçer; işlem bitince tekrar hazır kuyruğuna girer.
+
+CPU zamanlayıcısı (scheduler) hazır kuyruğundaki süreçlerden hangisinin çalışacağını seçer. Başlıca algoritmalar şunlardır: FCFS (ilk gelen ilk hizmet alır), SJF (en kısa iş önce), öncelik tabanlı zamanlama ve Round Robin. Round Robin'de her sürece sabit bir zaman dilimi (time quantum) verilir; süre dolunca süreç kuyruğun sonuna atılır. Zaman dilimi çok küçükse bağlam değiştirme (context switch) maliyeti artar, çok büyükse algoritma FCFS'e benzer.
+
+Bağlam değiştirme, CPU'nun bir süreçten diğerine geçerken eski sürecin durumunu PCB'ye (Process Control Block) kaydetmesi ve yenisinin durumunu yüklemesidir. Bu sırada yararlı iş yapılmaz, bu yüzden saf ek yüktür.

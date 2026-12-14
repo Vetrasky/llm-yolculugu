@@ -1,0 +1,9 @@
+Aşırı öğrenme, modelin eğitim verisini ezberleyip yeni veride kötü performans göstermesidir.  
+
+- Aşırı öğrenmenin belirtisi: eğitim hatası çok düşük, doğrulama hatası yüksek.  
+- Yetersiz öğrenmede (underfitting) model hem eğitim hem doğrulama verisinde kötü sonuç verir; çünkü veriyi öğrenebilecek kapasiteye sahip değildir.  
+- Aşırı öğrenmeyi azaltmanın yolları: daha fazla eğitim verisi toplamak, modeli basitleştirmek, erken durdurma (early stopping) uygulamak ve düzenlileştirme (regularization) kullanmak.  
+- L1 düzenlileştirme, kayıp fonksiyonuna ağırlıkların mutlak değerleri toplamını ekler ve bazı ağırlıkları tam sıfıra iterek özellik seçimi yapar.  
+- L2 düzenlileştirme, ağırlıkların kareleri toplamını ekler ve ağırlıkları küçük tutar.  
+- Dropout, sinir ağlarında eğitim sırasında nöronların belirli bir olasılıkla rastgele devre dışı bırakılmasıdır.  
+- Veri; eğitim, doğrulama ve test olarak ayrılır; hiperparametreler doğrulama kümesiyle seçilir, test kümesi yalnızca en sonda, modelin genel başarısını ölçmek için bir kez kullanılır.

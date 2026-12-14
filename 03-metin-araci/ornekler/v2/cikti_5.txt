@@ -1,0 +1,7 @@
+Ana fikir: Hücresel solunum, glikozun parçalanmasıyla ATP üretimini sağlayan ve oksijenli ile oksijensiz (fermanti) olmak üzere iki farklı yol içeren bir süreçtir.
+
+- Oksijenli solunumun genel denklemi: glikoz + oksijen → karbondioksit + su + enerji.  
+- Üç ana aşama: glikoliz (sitoplazmada, oksijen gerektirmez, 1 glikoz → 2 pirüvat, net 2 ATP ve 2 NADH), Krebs döngüsü (mitokondri matriksinde, pirüvat → asetil‑KoA, CO₂, NADH ve FADH2 üretir) ve oksidatif fosforilasyon (elektron taşıma zinciri, iç zarada, NADH/FADH2 elektronları, son alıcı oksijen, su oluşur, yaklaşık 26‑28 ATP).  
+- Elektron taşıma zincirinde ATP sentaz enzimi aracılığıyla yaklaşık 26‑28 ATP sentezlenir.  
+- Oksijen yoksa pirüvat fermantasyona girer: hayvan hücrelerinde laktik asit, mayada alkol fermantasyonu.  
+- Fermantasyonda sadece glikolizden elde edilen 2 ATP üretilir; verim oksijenli solunumdan çok düşüktür.

@@ -1,0 +1,7 @@
+Ana fikir: Süreç yönetimi, bir programın belleğe yüklenmesi, yaşam döngüsü, zamanlayıcı algoritmaları ve bağlam değiştirme maliyeti gibi temel kavramları kapsar.
+
+- Süreç, belleğe yüklenmiş, CPU zamanı alan aktif varlık olup kendi adres alanı, program sayacı, yazmaçları ve yığınına sahiptir.  
+- Süreç yaşam döngüsü beş durumdan oluşur: yeni, hazır, çalışıyor, bekliyor ve sonlandı; hazır durumdaki süreç CPU atanmasını bekler, çalışan süreç I/O başlatırsa bekleme durumuna geçer ve I/O bittiğinde tekrar hazır kuyruğa döner.  
+- CPU zamanlayıcısı (scheduler), hazır kuyruğundaki süreçlerden hangisinin çalışacağını seçir; temel algoritmalar FCFS, SJF, öncelik tabanlı zamanlama ve Round Robin'dir.  
+- Round Robin’da her sürece sabit bir zaman dilimi (time quantum) verilir; zaman dilimi dolunca süreç kuyruğun sonuna atılır; çok küçük quantum bağlam değiştirme maliyetini artırır, çok büyük quantum algoritmayı FCFS’e benzetir.  
+- Bağlam değiştirme, CPU’nun bir süreçten diğerine geçerken eski sürecin durumunu PCB’ye kaydetmesi ve yenisinin durumunu yüklemesidir; bu işlem sırasında yararlı iş yapılmaz ve saf ek yüktür.

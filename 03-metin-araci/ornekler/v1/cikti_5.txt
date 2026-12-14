@@ -1,0 +1,7 @@
+Hücresel solunum, glikozun parçalanarak ATP üretildiği oksijenli süreçtir.  
+- Genel denklem: glikoz + oksijen → karbondioksit + su + enerji.  
+- Üç aşama: glikoliz, Krebs döngüsü, oksidatif fosforilasyon (elektron taşıma zinciri).  
+- Glikoliz sitoplazmada gerçekleşir, oksijen gerektirmez; 1 glikoz → 2 pirüvat + net 2 ATP + 2 NADH.  
+- Pirüvat mitokondriye girip asetil‑KoA’ya dönüşür, Krebs döngüsü matrikste CO₂, NADH ve FADH₂ üretir.  
+- Elektron taşıma zinciri iç zar’da NADH ve FADH₂ elektronlarını verir; son alıcı oksijendir ve suya indirgenir, ATP sentaz ile yaklaşık 26‑28 ATP sentezlenir.  
+- Oksijen yoksa pirüvat fermantasyona uğrar: hayvan hücrelerinde laktik asit, mayada alkol fermantasyonu; sadece glikolizdeki 2 ATP elde edilir, verim düşük olur.
